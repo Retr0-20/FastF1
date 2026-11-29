@@ -1,0 +1,23 @@
+Driver,Team,Predicted Position,Actual Position,Change Arrow,Prediction Outcome
+RUS,Mercedes,2,1,↑1,Underestimated
+ANT,Mercedes,1,2,↓1,Overestimated
+NOR,McLaren,5,3,↑2,Underestimated
+PIA,McLaren,6,4,↑2,Underestimated
+HAD,Red Bull Racing,4,5,↓1,Overestimated
+VER,Red Bull Racing,3,6,↓3,Overestimated
+LEC,Ferrari,7,7,→,Spot On
+LIN,Racing Bulls,9,8,↑1,Underestimated
+HAM,Ferrari,8,9,↓1,Overestimated
+LAW,Racing Bulls,10,10,→,Spot On
+BEA,Haas F1 Team,14,11,↑3,Underestimated
+GAS,Alpine,12,12,→,Spot On
+BOR,Audi,11,13,↓2,Overestimated
+COL,Alpine,15,14,↑1,Underestimated
+CAM,Haas F1 Team,16,15,↑1,Underestimated
+HUL,Audi,13,16,↓3,Overestimated
+SAI,Williams,19,17,↑2,Underestimated
+ALB,Williams,17,18,↓1,Overestimated
+ALO,Aston Martin,18,19,↓1,Overestimated
+STR,Aston Martin,20,20,→,Spot On
+BOT,Cadillac,21,21,→,Spot On
+PER,Cadillac,22,22,→,Spot On
