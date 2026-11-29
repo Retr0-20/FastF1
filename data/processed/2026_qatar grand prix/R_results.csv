@@ -1,23 +1,23 @@
 Position,Driver,Driver Name,Team,Status,Points,GridPosition,Change
-,ANT,Kimi Antonelli,Mercedes,,0,—,—
-,ALO,Fernando Alonso,Aston Martin,,0,—,—
-,BOT,Valtteri Bottas,Cadillac,,0,—,—
-,PER,Sergio Perez,Cadillac,,0,—,—
-,ALB,Alexander Albon,Williams,,0,—,—
-,CAM,Rafael Camara,Haas F1 Team,,0,—,—
-,SAI,Carlos Sainz,Williams,,0,—,—
-,GAS,Pierre Gasly,Alpine,,0,—,—
-,COL,Franco Colapinto,Alpine,,0,—,—
-,HUL,Nico Hulkenberg,Audi,,0,—,—
-,BEA,Oliver Bearman,Haas F1 Team,,0,—,—
-,BOR,Gabriel Bortoleto,Audi,,0,—,—
-,LAW,Liam Lawson,Racing Bulls,,0,—,—
-,HAD,Isack Hadjar,Red Bull Racing,,0,—,—
-,LEC,Charles Leclerc,Ferrari,,0,—,—
-,HAM,Lewis Hamilton,Ferrari,,0,—,—
-,NOR,Lando Norris,McLaren,,0,—,—
-,VER,Max Verstappen,Red Bull Racing,,0,—,—
-,PIA,Oscar Piastri,McLaren,,0,—,—
-,RUS,George Russell,Mercedes,,0,—,—
-,STR,Lance Stroll,Aston Martin,,0,—,—
-,LIN,Arvid Lindblad,Racing Bulls,,0,—,—
+1,ANT,Kimi Antonelli,Mercedes,Finished,25,2,↑1
+2,RUS,George Russell,Mercedes,Finished,18,1,↓1
+3,PIA,Oscar Piastri,McLaren,Finished,15,4,↑1
+4,VER,Max Verstappen,Red Bull Racing,Finished,12,6,↑2
+5,NOR,Lando Norris,McLaren,Finished,10,3,↓2
+6,HAM,Lewis Hamilton,Ferrari,Finished,8,9,↑3
+7,LEC,Charles Leclerc,Ferrari,Finished,6,7,→
+8,HAD,Isack Hadjar,Red Bull Racing,Finished,4,5,↓3
+9,LAW,Liam Lawson,Racing Bulls,Lapped,2,10,↑1
+10,BOR,Gabriel Bortoleto,Audi,Lapped,1,13,↑3
+11,BEA,Oliver Bearman,Haas F1 Team,Lapped,0,11,→
+12,HUL,Nico Hulkenberg,Audi,Lapped,0,15,↑3
+13,COL,Franco Colapinto,Alpine,Lapped,0,14,↑1
+14,GAS,Pierre Gasly,Alpine,Lapped,0,12,↓2
+15,SAI,Carlos Sainz,Williams,Lapped,0,16,↑1
+16,CAM,Rafael Camara,Haas F1 Team,Lapped,0,18,↑2
+17,ALB,Alexander Albon,Williams,Lapped,0,17,→
+18,PER,Sergio Perez,Cadillac,Lapped,0,22,↑4
+19,BOT,Valtteri Bottas,Cadillac,Lapped,0,21,↑2
+R,ALO,Fernando Alonso,Aston Martin,Retired,0,19,OUT
+R,STR,Lance Stroll,Aston Martin,Retired,0,20,OUT
+R,LIN,Arvid Lindblad,Racing Bulls,Retired,0,8,OUT
