@@ -318,7 +318,7 @@ prediction_path = (
     / "data"
     / "predictions"
     / EVENT_FOLDER
-    / f"quali_prediction_from_practice.csv"
+    / f"quali_prediction.csv"
 )
 prediction_path.parent.mkdir(parents=True, exist_ok=True)
 

@@ -9,7 +9,7 @@ CACHE_DIR = config.CACHE_DIR
 CACHE_DIR.mkdir(exist_ok=True)
 EVENT_FOLDER = f1_utils.get_event_folder()
 fastf1.Cache.configure(cache_dir=CACHE_DIR)
-OUTPUT_PATH = PROJECT_ROOT / f"data/predictions/{EVENT_FOLDER}/predicted_qualifying_results.csv"
+OUTPUT_PATH = PROJECT_ROOT / f"data/predictions/{EVENT_FOLDER}/quali_prediction.csv"
 # create file if it doesn't exist if it does exist, don't freak out (FileExistsError)
 OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
 
