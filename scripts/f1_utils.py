@@ -1,6 +1,5 @@
 import pandas as pd
 import fastf1
-import f1_utils
 import config
 
 # ----------------------------------------------
