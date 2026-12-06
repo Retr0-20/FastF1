@@ -1,0 +1,23 @@
+Position,Driver,DriverName,Team,Q1,Q1Seconds,Q2,Q2Seconds,Q3,Q3Seconds,Status,Potential Points
+1.0,HAD,Isack Hadjar,Red Bull Racing,1:24.544,84.544,1:24.110,84.11,1:23.956,83.956,,25
+2.0,ANT,Kimi Antonelli,Mercedes,1:25.142,85.142,1:24.692,84.692,1:24.073,84.073,,18
+3.0,RUS,George Russell,Mercedes,1:24.965,84.965,1:24.495,84.495,1:24.160,84.16,,15
+4.0,VER,Max Verstappen,Red Bull Racing,1:24.635,84.635,1:24.171,84.171,1:24.164,84.164,,12
+5.0,PIA,Oscar Piastri,McLaren,1:25.028,85.028,1:24.360,84.36,1:24.222,84.222,,10
+6.0,HAM,Lewis Hamilton,Ferrari,1:25.000,85.0,1:24.578,84.578,1:24.225,84.225,,8
+7.0,NOR,Lando Norris,McLaren,1:25.303,85.303,1:24.534,84.534,1:24.309,84.309,,6
+8.0,LEC,Charles Leclerc,Ferrari,1:24.980,84.98,1:24.648,84.648,1:24.390,84.39,,4
+9.0,LIN,Arvid Lindblad,Racing Bulls,1:25.171,85.171,1:24.713,84.713,1:24.966,84.966,,2
+10.0,LAW,Liam Lawson,Racing Bulls,1:25.375,85.375,1:25.053,85.053,1:25.219,85.219,,1
+11.0,GAS,Pierre Gasly,Alpine,1:25.503,85.503,1:25.169,85.169,N/A,,,0
+12.0,HUL,Nico Hulkenberg,Audi,1:25.414,85.414,1:25.210,85.21,N/A,,,0
+13.0,COL,Franco Colapinto,Alpine,1:25.738,85.738,1:25.320,85.32,N/A,,,0
+14.0,BEA,Oliver Bearman,Haas F1 Team,1:25.602,85.602,1:25.548,85.548,N/A,,,0
+15.0,SAI,Carlos Sainz,Williams,1:26.051,86.051,1:25.801,85.801,N/A,,,0
+16.0,BOR,Gabriel Bortoleto,Audi,1:25.476,85.476,N/A,,N/A,,,0
+17.0,ALB,Alexander Albon,Williams,1:26.102,86.102,N/A,,N/A,,,0
+18.0,CAM,Rafael Camara,Haas F1 Team,1:26.458,86.458,N/A,,N/A,,,0
+19.0,ALO,Fernando Alonso,Aston Martin,1:26.513,86.513,N/A,,N/A,,,0
+20.0,STR,Lance Stroll,Aston Martin,1:26.810,86.81,N/A,,N/A,,,0
+21.0,BOT,Valtteri Bottas,Cadillac,1:26.851,86.851,N/A,,N/A,,,0
+22.0,PER,Sergio Perez,Cadillac,1:26.994,86.994,N/A,,N/A,,,0
