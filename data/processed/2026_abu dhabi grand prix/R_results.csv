@@ -1,0 +1,23 @@
+Position,Driver,Driver Name,Team,Status,Points,GridPosition,Change
+1,VER,Max Verstappen,Red Bull Racing,Finished,25,4,↑3
+2,PIA,Oscar Piastri,McLaren,Finished,18,5,↑3
+3,ANT,Kimi Antonelli,Mercedes,Finished,15,2,↓1
+4,RUS,George Russell,Mercedes,Finished,12,3,↓1
+5,NOR,Lando Norris,McLaren,Finished,10,7,↑2
+6,HAM,Lewis Hamilton,Ferrari,Finished,8,6,→
+7,LEC,Charles Leclerc,Ferrari,Finished,6,8,↑1
+8,HAD,Isack Hadjar,Red Bull Racing,Finished,4,1,↓7
+9,GAS,Pierre Gasly,Alpine,Finished,2,11,↑2
+10,BEA,Oliver Bearman,Haas F1 Team,Finished,1,14,↑4
+11,COL,Franco Colapinto,Alpine,Finished,0,13,↑2
+12,HUL,Nico Hulkenberg,Audi,Finished,0,12,→
+13,LAW,Liam Lawson,Racing Bulls,Finished,0,10,↓3
+14,SAI,Carlos Sainz,Williams,Lapped,0,15,↑1
+15,CAM,Rafael Camara,Haas F1 Team,Lapped,0,18,↑3
+16,ALO,Fernando Alonso,Aston Martin,Lapped,0,19,↑3
+17,ALB,Alexander Albon,Williams,Lapped,0,17,→
+18,STR,Lance Stroll,Aston Martin,Lapped,0,20,↑2
+19,PER,Sergio Perez,Cadillac,Lapped,0,22,↑3
+R,BOR,Gabriel Bortoleto,Audi,Retired,0,16,OUT
+R,BOT,Valtteri Bottas,Cadillac,Retired,0,21,OUT
+R,LIN,Arvid Lindblad,Racing Bulls,Retired,0,9,OUT
