@@ -42,7 +42,7 @@ def get_event_folder():
 
 
 # ----------------------------------------------
-# Utility function for printing a weather summary for the specified year, event, and session type
+# Utility function for getting the weather data for the specified year, event, and session type
 def get_weather_data():
     session = fastf1.get_session(config.YEAR, config.EVENT, config.SESSION_TYPE)
     session.load()
@@ -50,12 +50,15 @@ def get_weather_data():
 
 
 # ----------------------------------------------
-# Utility function for printing a weather summary for the specified year, event, and session type
-# Utility function for printing a weather summary for the specified year, event, and session type
+# Utility function for building a weather summary from a weather DataFrame
 def get_weather_summary(weather):
 
     clean = weather[weather["TrackTemp"] > 0]
-    
+
+    # all readings were sensor dropouts, nothing to summarise
+    if clean.empty:
+        return None
+
     first = clean.iloc[0]
     last = clean.iloc[-1]
 
@@ -82,12 +85,11 @@ def get_time_of_day_summary(weather):
     start_seconds = int(start_td.total_seconds())
     end_seconds = int(end_td.total_seconds())
 
-    # ADD these two raw values to the dict:
     return {
         "Starting Hour": f"{start_seconds // 3600:02d}:{(start_seconds % 3600) // 60:02d}",
         "Ending Hour": f"{end_seconds // 3600:02d}:{(end_seconds % 3600) // 60:02d}",
-        "start_seconds": start_seconds,     # ← new
-        "end_seconds": end_seconds          # ← new
+        "start_seconds": start_seconds,
+        "end_seconds": end_seconds
     }
 
 
@@ -142,7 +144,7 @@ points_map = {
     9: 2,
     10: 1
 }
-    
+
 points_map_sprint = {
     1: 8,
     2: 7,
