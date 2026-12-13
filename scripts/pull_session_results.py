@@ -18,7 +18,7 @@ SESSION_TYPE = config.SESSION_TYPE
 EVENT_FOLDER = f1_utils.get_event_folder()
 
 OUTPUT_PATH = PROJECT_ROOT / f"data/processed/{EVENT_FOLDER}/{SESSION_TYPE}_results.csv"
-# create file if it doesn't exist if it does exist, don't freak out (FileExistsError)
+# create folder if it doesn't exist if it does exist, don't freak out (FileExistsError)
 OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
 
 
@@ -316,10 +316,11 @@ if __name__ == "__main__":
     # Wall-clock end = scheduled start + data duration
     local_start = f1_utils.get_local_session_start()
     local_end = local_start + timedelta(seconds=times["end_seconds"])
+    duration_seconds = times["end_seconds"] - times["start_seconds"]
     print(f"\nTiming summary (local time) for {YEAR} {EVENT} {SESSION_TYPE}:\n")
     print(f"Session commenced: {local_start.strftime('%H:%M %Z')}")
     print(f"Session ended:     {local_end.strftime('%H:%M %Z')}")
-    print(f"Duration:          {times['Ending Hour']}")
+    print(f"Duration:          {duration_seconds // 3600:02d}:{(duration_seconds % 3600) // 60:02d}")
 
     weather_summary = f1_utils.get_weather_summary(weather)
     print("\n" + "=" * 60)
