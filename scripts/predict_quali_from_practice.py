@@ -9,9 +9,6 @@ CACHE_DIR = config.CACHE_DIR
 CACHE_DIR.mkdir(exist_ok=True)
 EVENT_FOLDER = f1_utils.get_event_folder()
 fastf1.Cache.configure(cache_dir=CACHE_DIR)
-OUTPUT_PATH = PROJECT_ROOT / f"data/processed/{EVENT_FOLDER}/predicted_qualifying_results.csv"
-# create file if it doesn't exist if it does exist, don't freak out (FileExistsError)
-OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
 
 # ---------------------------------------------------------------------
 # Configuration
@@ -185,7 +182,7 @@ def get_best_lap_per_driver(csv_path, session_type):
                 best_sector3_seconds=("Sector3Seconds", "min")
         ).reset_index()
     )
-    
+
     # Merge best complete lap with best individual sectors
     best_laps = best_laps.merge(
         best_sectors,
@@ -321,11 +318,9 @@ prediction_path = (
     / f"quali_prediction.csv"
 )
 prediction_path.parent.mkdir(parents=True, exist_ok=True)
-
-# After predict_quali_from_practice(), save prediction first
 quali_prediction.to_csv(prediction_path, index=False)
 
-# Create CLEAN display version (ONLY seconds, human-readable preview)
+# Display preview for the terminal
 display_output = quali_prediction[['predicted_quali_position', 'Driver', 'Team', 'best_FP1_lap', 'best_FP1_theoretical_lap',
                                    'best_FP2_lap', 'best_FP2_theoretical_lap', 'best_FP3_lap', 'best_FP3_theoretical_lap',
                                    'prediction_score']]
@@ -335,6 +330,3 @@ print(display_output.to_string(index=False))
 
 print("\nSaved qualifying prediction:")
 print(prediction_path)
-
-print("\nPredicted Qualifying Order saved to CSV at:", OUTPUT_PATH)
-display_output.to_csv(OUTPUT_PATH, index=False)
