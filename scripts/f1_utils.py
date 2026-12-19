@@ -130,6 +130,22 @@ def seconds_to_sector_time(seconds):
 
 
 # ----------------------------------------------
+# Utility function for listing weekend folders in data/processed, optionally filtered to one year
+def get_weekend_folders(year=None):
+    processed = config.PROJECT_ROOT / "data" / "processed"
+
+    if not processed.exists():
+        return []
+
+    folders = [p for p in processed.iterdir() if p.is_dir()]
+
+    if year is not None:
+        folders = [p for p in folders if p.name.startswith(f"{year}_")]
+
+    return sorted(folders)
+
+
+# ----------------------------------------------
 # Utility function for getting the points
 
 points_map = {
